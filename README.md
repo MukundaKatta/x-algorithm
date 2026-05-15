@@ -227,7 +227,7 @@ The framework runs sources and hydrators in parallel where possible, with config
 
 ### Pipeline Stages
 
-1. **Query Hydration**: Fetch the user's recent engagements history and metadata (eg. following list)
+1. **Query Hydration**: Fetch the user's recent engagement history and metadata (e.g., following list)
 
 2. **Candidate Sourcing**: Retrieve candidates from:
    - **Thunder**: Recent posts from followed accounts (in-network)
